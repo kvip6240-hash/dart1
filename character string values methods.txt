@@ -1,0 +1,25 @@
+ void main(){
+   String s="  Hello Dart programming dart";
+   print(s);
+   print(s.length);
+   print(s.isEmpty);
+   print(s.isNotEmpty);
+   print(s.runtimeType);
+   
+   //methods
+   print(s.trim());
+   print(s.toUpperCase());
+   print(s.toLowerCase());
+   print(s.contains('o'));
+   print(s.startsWith(" "));
+   print(s.endsWith("g"));
+   print(s.indexOf("r"));
+   print(s.lastIndexOf("r"));
+   print(s.indexOf("s"));
+   print(s.replaceAll("r","R"));
+   print(s.replaceFirst("r","R"));
+   var l=s.split(" ");
+   print(l.length);
+   print(l.join(" "));
+   print(s.toString());
+ }

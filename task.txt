@@ -1,0 +1,413 @@
+void main() {
+  // even or odd
+  int a = 10;
+  if (a % 2 == 0) {
+    print("$a is even number");
+  } else {
+    print("$a is odd number");
+  }
+  //leap year
+  int b = 2020;
+
+  if (b % 4 == 0) {
+    print("It is a Leap year");
+  } else {
+    print("It is not a Leap Year");
+  }
+
+  if (b % 4 == 0 && b % 400 == 0 && b % 100 != 0) {
+    print("It is a Leap year");
+  } else {
+    print("It is not a Leap year");
+  }
+  //max2 numbers
+  int c = 10;
+  int d = 5;
+  if (c > d) {
+    print("$c is greater number");
+  } else {
+    print("$d is greater number");
+  }
+  //max 3num
+  int e = 5;
+  int f = 6;
+  int g = 7;
+  if (e > f && f > g) {
+    print("$e is greater number");
+  } else if (f > e && f > g) {
+    print("$f is greater number");
+  } else {
+    print("$g is greater number");
+  }
+  //voting
+  int vote = 14;
+  if (vote >= 18) {
+    print("eligible for vote");
+  } else {
+    print("not eligible for vote");
+  }
+  // positive and negitive,zero
+  num myNumber = 5;
+
+  if (myNumber.sign == 1) {
+    print('$myNumber is positive');
+  } else if (myNumber.sign == -1) {
+    print('$myNumber is negative');
+  } else if (myNumber.sign == 0) {
+    print('$myNumber is zero');
+  }
+  //divisible
+  int number = 14;
+
+  if (number % 3 == 0 && number % 5 == 0) {
+    print('$number is divisible');
+  } else {
+    print('$number is not divisible ');
+  }
+  //marks
+  int mark = 50;
+
+  if (mark >= 90 && mark <= 100) {
+    print("Excellent");
+  } else if (mark >= 75 && mark < 89) {
+    print("Good");
+  } else if (mark >= 60 && mark < 74) {
+    print("above average");
+  } else if (mark >= 40 && mark < 59) {
+    print("average");
+  } else if (mark >= 35 && mark < 39) {
+    print("pass");
+  } else if (mark > 100) {
+    print("Invalid mark");
+  } else {
+    print("fail");
+  }
+  // uppercase and lowercase
+  String ch = "K";
+  if (ch.length == 1) {
+    int ascii = ch.codeUnitAt(0);
+
+    if (ascii >= 65 && ascii <= 90) {
+      print("$ch is uppercase");
+    } else if (ascii >= 97 && ascii <= 122) {
+      print("$ch is lowercase");
+    } else {
+      print("$ch is not an alphabet character");
+    }
+  } else {
+    print("pleace enter only one character");
+  }
+}
+void main(){
+  // even or odd
+  int a=10;
+  if(a%2==0){
+    print("$a is even number");
+  }
+  else{
+    print("$a is odd number");
+  }
+   //leap year
+  int b=2020;
+  
+  if(b%4==0){
+    print("It is a Leap year");
+  }
+  else{
+    print("It is not a Leap Year");
+  }
+  
+  if(b%4==0 && b%400==0 && b%100!=0){
+    print("It is a Leap year");
+  }
+  else{
+    print("It is not a Leap year");
+  }
+  //max2 numbers
+  int c=10;
+  int d=5;
+  if(c>d){
+    print("$c is greater number");
+  }
+  else{
+    print("$d is greater number");
+  }
+  //max 3num
+  int e=5;
+  int f=6;
+  int g=7;
+  if(e>f&&f>g){
+    print("$e is greater number");
+  }
+  else if(f>e&&f>g) {
+    print("$f is greater number");
+  }
+  else{
+    print("$g is greater number");
+  }
+  //voting 
+  int vote =14;
+  if(vote>=18){
+    print("eligible for vote");
+  }else{
+    print("not eligible for vote");
+  }
+  // positive and negitive,zero
+  num myNumber = 5;
+
+  if (myNumber.sign == 1) {
+    print('$myNumber is positive');
+  } else if (myNumber.sign == -1) {
+    print('$myNumber is negative');
+  } else if (myNumber.sign == 0) {
+    print('$myNumber is zero');
+  }
+  //divisible
+  int number = 14; 
+
+  if (number % 3 == 0 && number % 5 == 0) {
+    print('$number is divisible');
+  } else {
+    print('$number is not divisible ');
+  }
+  //marks
+  int mark = 50;
+
+  if (mark >= 90 && mark <= 100) {
+    print("Excellent");
+  } else if (mark >= 75 && mark < 89) {
+    print("Good");
+  } else if (mark >= 60 && mark < 74) {
+    print("above average");
+  } else if (mark >= 40 && mark < 59) {
+    print("average");
+  } else if (mark >= 35 && mark < 39) {
+    print("pass");
+  } else if (mark > 100) {
+    print("Invalid mark");
+  } else {
+    print("fail");
+  }
+  void main() {
+  //palindrome 
+ int a=525;
+  int b=525;
+  int num=0;
+  while(a>0){
+    int digit=a%10;
+    num=num*10+digit;
+    a~/=10;
+   
+  }
+   if(b==num){
+     print("this is a palindrome number:$num");
+   }else{
+     print("this is not palindrome number:$num");
+   }
+  
+}
+void main() {
+  // even or odd
+  int a = 10;
+  if (a % 2 == 0) {
+    print("$a is even number");
+  } else {
+    print("$a is odd number");
+  }
+  //leap year
+  int b = 2020;
+
+  if (b % 4 == 0) {
+    print("It is a Leap year");
+  } else {
+    print("It is not a Leap Year");
+  }
+
+  if (b % 4 == 0 && b % 400 == 0 && b % 100 != 0) {
+    print("It is a Leap year");
+  } else {
+    print("It is not a Leap year");
+  }
+  //max2 numbers
+  int c = 10;
+  int d = 5;
+  if (c > d) {
+    print("$c is greater number");
+  } else {
+    print("$d is greater number");
+  }
+  //max 3num
+  int e = 5;
+  int f = 6;
+  int g = 7;
+  if (e > f && f > g) {
+    print("$e is greater number");
+  } else if (f > e && f > g) {
+    print("$f is greater number");
+  } else {
+    print("$g is greater number");
+  }
+  //voting
+  int vote = 14;
+  if (vote >= 18) {
+    print("eligible for vote");
+  } else {
+    print("not eligible for vote");
+  }
+  // positive and negitive,zero
+  int myNumber = 5;
+
+  if (myNumber.sign == 1) {
+    print('$myNumber is positive');
+  } else if (myNumber.sign == -1) {
+    print('$myNumber is negative');
+  } else if (myNumber.sign == 0) {
+    print('$myNumber is zero');
+  }
+  //divisible
+  int number = 14;
+
+  if (number % 3 == 0 && number % 5 == 0) {
+    print('$number is divisible');
+  } else {
+    print('$number is not divisible ');
+  }
+  //marks
+  int mark = 50;
+
+  if (mark >= 90 && mark <= 100) {
+    print("Excellent");
+  } else if (mark >= 75 && mark < 89) {
+    print("Good");
+  } else if (mark >= 60 && mark < 74) {
+    print("above average");
+  } else if (mark >= 40 && mark < 59) {
+    print("average");
+  } else if (mark >= 35 && mark < 39) {
+    print("pass");
+  } else if (mark > 100) {
+    print("Invalid mark");
+  } else {
+    print("fail");
+  }
+  // uppercase and lowercase
+  String ch = "K";
+  if (ch.length == 1) {
+    int ascii = ch.codeUnitAt(0);
+
+    if (ascii >= 65 && ascii <= 90) {
+      print("$ch is uppercase");
+    } else if (ascii >= 97 && ascii <= 122) {
+      print("$ch is lowercase");
+    } else {
+      print("$ch is not an alphabet character");
+    }
+  } else {
+    print("pleace enter only one character");
+  }
+  //vowel
+  String vo = "w";
+
+  if (vo == "a" || vo == "e" || vo == "i" || vo == "o" || vo == "u") {
+    print("$vo is a vowel");
+  } else {
+    print("$vo is a consonant");
+  }
+  //looping
+  for (int i = 1; i <= 100; i++) {
+    print(i);
+  }
+//revers
+  for (int i = 100; i >= 1; i--) {
+    print(i);
+  }
+  //palindrome numbers
+  int l = 123;
+  int m = 123;
+  int num = 0;
+  while (l > 0) {
+    int digit = l % 10;
+    num = num * 10 + digit;
+    l ~/= 10;
+  }
+  if (m == num) {
+    print("this is a palindrome number:$num");
+  } else {
+    print("this is not palindrome number:$num");
+  }
+  //armstrong number
+  int n = 371;
+  int o = 371;
+  int p = 0;
+
+  while (n != 0) {
+    int numb = n % 10;
+    p += numb * numb * numb;
+    n ~/= 10;
+  }
+
+  if (p == o) {
+    print("It is an Armstrong number");
+  } else {
+    print("It is not an Armstrong number");
+  }
+  //sum of digits
+  int q = 1234;
+  int sum = 0;
+  String steps = "";
+
+  int temp = q;
+  while (temp != 0) {
+    int digit = temp % 10;
+    sum += digit;
+    steps = "$digit${steps.isEmpty ? "" : " + $steps"}";
+    temp ~/= 10;
+  }
+  print("$steps = $sum");
+  //perfect number
+  int r =6;
+  int s = 0;
+  for (int i = 1; i < r; i++) {
+    if (r % i == 0) {
+      s += i;
+    }
+  }
+
+  if (s == r) {
+    print("$r is a Perfect Number");
+  } else {
+    print("$s is not a Perfect Number");
+  }
+  //largest digit
+  int t =5489;
+  int u = 0;
+
+  while (t > 0) {
+    int digit = t % 10; 
+    if (digit > u) {
+      u = digit;
+    }
+    u ~/= 10; 
+  }
+
+  print("Largest digit is: $u");
+}
+// fibonacci
+void main() {
+  int n = 10;
+  int a = 0;
+  int b = 1;
+  int c = 0; // declare c outside so it can be used later
+
+  print(a);
+  for (int i = 1; i <= n; i++) {
+    c = a + b;
+    a = b;
+    b = c;
+    print(c); // print each term
+  }
+}
+
+}
+
+

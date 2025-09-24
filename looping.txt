@@ -1,0 +1,79 @@
+ //looping
+  for (int i = 1; i <= 100; i++) {
+    print(i);
+  }
+//revers
+  for (int i = 100; i >= 1; i--) {
+    print(i);
+  }
+  //palindrome numbers
+  int l = 123;
+  int m = 123;
+  int num = 0;
+  while (l > 0) {
+    int digit = l % 10;
+    num = num * 10 + digit;
+    l ~/= 10;
+  }
+  if (m == num) {
+    print("this is a palindrome number:$num");
+  } else {
+    print("this is not palindrome number:$num");
+  }
+  //armstrong number
+  int n = 371;
+  int o = 371;
+  int p = 0;
+
+  while (n != 0) {
+    int numb = n % 10;
+    p += numb * numb * numb;
+    n ~/= 10;
+  }
+
+  if (p == o) {
+    print("It is an Armstrong number");
+  } else {
+    print("It is not an Armstrong number");
+  }
+  //sum of digits
+  int q = 1234;
+  int sum = 0;
+  String steps = "";
+
+  int temp = q;
+  while (temp != 0) {
+    int digit = temp % 10;
+    sum += digit;
+    steps = "$digit${steps.isEmpty ? "" : " + $steps"}";
+    temp ~/= 10;
+  }
+  print("$steps = $sum");
+  //perfect number
+  int r =6;
+  int s = 0;
+  for (int i = 1; i < r; i++) {
+    if (r % i == 0) {
+      s += i;
+    }
+  }
+
+  if (s == r) {
+    print("$r is a Perfect Number");
+  } else {
+    print("$s is not a Perfect Number");
+  }
+  //largest digit
+  int t =5489;
+  int u = 0;
+
+  while (t > 0) {
+    int digit = t % 10; 
+    if (digit > u) {
+      u = digit;
+    }
+    u ~/= 10; 
+  }
+
+  print("Largest digit is: $u");
+}

@@ -1,0 +1,38 @@
+ void main(){
+   Map<String,dynamic> user1={"name":"Sabari",
+                              "place":"cbe",
+                              "age":25,
+                              "mark":[90,78,98,67,88],
+                              "address":{
+                                "street":"first street",
+                                "city":"cbe",
+                                "state":"Tamilnadu"
+                              }
+                             };
+   Map<int,String> user2={1:"Krishna",2:"Sabari",3:"Mayavan"};
+   List users=[ {"name":"Sabari","place":"cbe","age":25},
+               {"name":"Krishna","place":"chennai","age":25},
+            {"name":"Mayavan","place":"chennai","age":23,"mobile":7845655}
+                
+              ];
+   
+   print(user1);
+   print(users.length);
+   print(users[0]["name"]);
+   print(user1.isEmpty);
+   print(user1.isNotEmpty);
+   print(user1.length);
+   print(user1.keys);
+   print(user1.values);
+   print(user1.runtimeType);
+   
+   //methods
+   print(user1.containsKey(" name".trim()));
+   print(user1.containsValue(25));
+   print(user1.remove("age"));
+   print(user1);
+  // user1.clear();
+   print(user1);
+   user1.forEach((k,v)=>print("$k:$v"));
+   
+ }

@@ -1,0 +1,176 @@
+void main(){
+  List <String> a=["cat","silent","tac","act","pen","listen"];
+  
+  Map<String, List<String>> groups={};
+  
+  for (var word in a){
+    var c=word.split('');
+    for(int i=0;i<c.length - 1;i++){
+      for(int j=0;j<c.length-i-1;j++){
+        if(c[j].compareTo(c[j+1])>0){
+          var d=c[j];
+          c[j]=c[j];
+          c[j+1]=d;
+        }
+      }
+    }
+    var key = c.join('');
+    
+  }
+}
+
+void main(){
+  //list of integer
+  List<int> numb=[1,2,3,4,5,6];
+  print("List elements:");
+  for(int num in numb){
+    print(num);
+  }
+
+  
+  //add an element to a number
+  List<int> a=[10,20,30];
+  a.add(40);
+  for(int num in a){
+    print(num);
+  }
+  
+  
+  //remove an element
+  List<int> b=[10,20,30,40,50];
+  b.remove(40);
+  for(int num in b){
+    print(num);
+  }
+  
+  
+  //length list
+  List<int> c=[2,3,4,3,5,5,6];
+  print("Length of list: ${c.length}");
+  
+  
+  //list contains a certain element
+  List d=[1,2,3,4,5];
+  if(d.contains(5)){
+    print("Is in a list");
+  }
+  else{
+    print("Is not in a list");
+  }
+  
+  
+  //sort a list in ascending 
+  List e=[2,5,1,0,8,6,4,3];
+  for (int i = 0; i < e.length - 1; i++) {
+    for (int j = 0; j < e.length - i - 1; j++) {
+      if (e[j] > e[j + 1]) {
+        int temp = e[j];
+        e[j] = e[j + 1];
+        e[j + 1] = temp;
+      }
+    }
+  }
+
+  print("ascending order: $e");
+
+ 
+  
+  //reverse a list
+  List f=[1,2,3,4,5,6];
+  List rever=[];
+  
+  for(int i=f.length-1;i>=0;i--){
+    rever.add(f[i]);
+  }
+  print("Reversed list:$rever");
+  
+  
+  //max and min values in list
+  List g=[19,49,29,5,38,4];
+  int max=g[0];
+  int min=g[0];
+  
+  for(int i=1;i<g.length;i++){
+    if(g[i]>max){
+      max = g[i];
+    }
+    if(g[i]<min){
+      min = g[i];
+    }
+  }
+  print("Maximum: $max");
+  print("Minimum: $min");
+  
+  
+  //sum all elements in list
+  List<int> h=[19,38,549,2];
+  int sum=0;
+  for(int i=0;i<h.length;i++){
+    sum += h[i];
+  }
+  print("Sum of elements: $sum");
+  
+  
+  //print the 1st and last elements  
+  List name=["vishwa","krishna","mayavan","sabari"];
+  String fst=name[0];
+  String lst=name[name.length-1];
+  print("First element: $fst");
+  print("Last element: $lst");
+  
+  
+  //remove duplicates in list
+  List aa = [10, 20, 30, 20, 40, 10, 50];
+  List unique = [];
+
+  for (int num in aa) {
+    if (!unique.contains(num)) {
+      unique.add(num);
+    }
+  }
+  print("After removing duplicate: $unique");
+  
+  
+  //merge 2 list
+  List a1=[1,2,3];
+  List a2=[4,5,6];
+  
+  List merged = a1 + a2;
+  print(merged);
+  
+  
+  // common element
+  List ab = [4,2,7,1,5,85,55,55];
+  List ac=[125,5,6,2,9,7,5,75,6,62,5,6,];
+  List q= [];
+
+  for (int i = 0; i < ab.length; i++) {
+    for (int j = i + 1; j < ac.length; j++) {
+      if (ab[i] == ac[j]) {
+        q.add(ab[i]);
+      }  
+    }
+  }
+  print("Common elements: $q");
+  
+  
+  //replace the value
+  
+  List rep=[1,2,3,4,5];
+  int index=1;
+  int newv=10;
+  rep[index]=newv;
+  print("After replacement: $rep");
+  
+  
+  //filtered even number
+  
+  List fil=[1,2,3,4,5,6,7,8,9];
+  List even=[];
+  
+  for(int i=0;i<fil.length;i++){
+    if
+  }
+  
+  
+}

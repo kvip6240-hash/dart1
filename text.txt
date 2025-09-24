@@ -1,0 +1,221 @@
+// Relational operator
+int sm=90;
+  int lg=67;
+  if(sm>lg){
+    print("$sm (sm)is greatest");  
+  }else if(lg>sm){
+    print("$lg (lg)is greatest");
+  }else{
+    print("both are equal");
+  }
+
+//arithmetic
+  
+  int w=80;
+  int j=70;
+  int ? summ;
+  int ?sub;
+  int ?mul;
+  double div;
+  summ=w+j;
+  print("sum of two numbers: $sum");
+  
+  sub=w-j;
+  print("subtraction of two numbers: $sub");
+  
+  mul=w*j;
+  print("multiplication of two numbers: $mul");
+  
+  div=w/j;
+  print("division of two numbers: $div");
+
+//leap year
+void main(){
+  //leap year
+ 
+  int a=2020;
+  
+  if(a%4==0){
+    print("It is a Leap year");
+  }
+  else{
+    print("It is not a Leap Year");
+  }
+  
+  if(a%4==0 && a%400==0 && a%100!=0){
+    print("It is a Leap year");
+  }
+  else{
+    print("It is not a Leap year");
+  }
+}
+
+//vote
+  int vote=14;
+  if(vote>=18){
+    print("Eligible for voting");
+  }
+  else{
+    print("Not Eligible for voting");
+  }
+
+//salary increment
+  
+  int sal=10000;
+  int per=10;
+  double ? increment;
+  double ? finalamt;
+  
+  increment=sal*per/100;
+  
+  finalamt=sal+increment;
+  
+  print("salary after increment: $finalamt");
+}
+
+//max 3num
+  int e=5;
+  int f=6;
+  int g=7;
+  if(e>f&&f>g){
+    print("$e is greater number");
+  }
+  else if(f>e&&f>g) {
+    print("$f is greater number");
+  }
+  else{
+    print("$g is greater number");
+  }
+ void main(){
+    //for loop
+   for(int i=0;i<=10;i++){
+     if(i==5){
+       //break;
+       continue;
+     }
+     print(i);
+   }
+   print("loop exits");
+ 
+   for(int i=10;i>=1;i--){
+     print(i);
+   }
+   //indefinite loop
+   int j=1;
+   while(j>=10){   //entry cntrol loop
+     print("$j.while loop");
+     j++;
+   }
+   
+   int k=1;
+   do{   //exit control loop
+     print("$k.do while loop");
+     k++;
+   }
+   while(k>=10);
+void main() {
+  int age = 25;
+  if (age >= 18) {
+    print("Eligible for vote");
+  } else {
+    print("Not eligible");
+  }
+
+  //marks
+  int mark = 5000;
+
+  if (mark >= 90 && mark <= 100) {
+    print("Excellent");
+  } else if (mark >= 80 && mark < 90) {
+    print("Good");
+  } else if (mark >= 70 && mark < 80) {
+    print("above average");
+  } else if (mark >= 50 && mark < 60) {
+    print("average");
+  } else if (mark >= 35 && mark < 50) {
+    print("pass");
+  } else if (mark > 100) {
+    print("Invalid mark");
+  } else {
+    print("fail");
+  }
+
+  var username = "test";
+  var password = "1234";
+  if (username == "test") {
+    if (password == "1234") {
+      print("Login success");
+    } else {
+      print("Login failed");
+    }
+  }
+
+  if (username == "tst" && password == "1234") {
+    print("Login success");
+  } else {
+    print("Login failed");
+  }
+  
+  //switch case
+  var today="sunday";
+  switch(today){
+    case "monday":{
+      print("Day 1");
+      break;
+    }
+    case "tuesday":{
+      print("Day 2");
+      break;
+    }
+    case "wednesday":{
+        print("Day 3");
+      break;
+    }
+      case "thursday":{
+        print("Day 4");
+      break;
+    }
+      case "friday":{
+        print("Day 5");
+      break;
+    }
+    default:{
+      print("weekend");
+      break;
+}
+  }
+}
+//fibonacci
+void main() {
+  int n=10;
+  int a=0;
+  int b=1;
+  print(a);
+  for (int i=1;i<=n;i++){
+    var c=(a+b);
+    b=a;
+    a=c;
+    print(c);
+  }
+}
+void main(){
+  int a=100;
+  for(int i=2;i<=a;i++){
+    bool prime=true;
+    for(int b=2;b<=i~/2;b++){
+      if(i%b==0){
+        prime=false;
+        break;
+      }
+      
+    }
+    if(prime){
+    print("$i");
+ 
+    }
+  }
+}
+ } 
+   
+   
+   

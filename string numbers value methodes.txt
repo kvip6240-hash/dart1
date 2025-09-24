@@ -1,0 +1,29 @@
+ void main(){
+   var a=20.18;
+   print(a);
+   //properties
+//    print(a.isEven);
+//    print(a.isOdd);
+   print(a.sign);
+   print(a.isFinite);
+   print(a.isInfinite);
+   print(a.runtimeType);
+   print(a.isNegative);
+   //methods
+   print(a.abs());
+   print(a.ceil());
+   print(a.floor());
+   print(a.round());
+   print(a.compareTo(10));
+   print(a.toInt());
+   print(a.toDouble());
+   print(a.remainder(6));
+   print(a.toStringAsFixed(3));  //after decimal point
+   print(a.toStringAsPrecision(3));  //total numbers
+   
+   String s1="25";
+   print(int.parse(s1)+20);
+   print(double.parse(s1)+25.7);
+   print(20.toString()+"50");
+   
+ }

@@ -1,0 +1,50 @@
+void main(){
+  print("Main function");
+  f1();     //calling function
+  print(sum(10,5));
+  print(sum(50,50));     //values are arguments
+  int? x=sum(200,20);
+  print(x);
+  optional_param(1,"Mayavan",21);
+   optional_param(1,"Krishna");
+   optional_param(1,"Vishwa",21);
+  // optional_param("Mayavan",21);
+  optional_named(age:25,name:"Dhanush");
+  optional_default("Krishna");
+  optional_default("Mayavan");
+  lamda();
+  
+}
+f1(){           //function declaration
+  print("User defined function");    //function definition
+}
+
+sum(int a,int b){   //a,b=>parameters
+  int c=a+b;
+  print(c);
+  return c;
+}
+
+optional_param([int? id,String? name,int? age]){
+  print(id);
+  print(name);
+  print(age);
+}
+optional_named({int? id,String? name,int? age}){
+  print(id);
+  print(name);
+  print(age);
+}
+optional_default(String name, {String course="Flutter"}){
+  print("$name is doing $course");
+}
+
+lamda()=>
+  
+  print("Lamda function");
+ 
+
+
+
+
+

@@ -1,0 +1,204 @@
+
+void main(){
+
+  //String
+  String str="34 56 78 90";
+  var list=str.split(" ");
+  print(list);
+
+
+  //palindrome a string
+  
+  String kl="malayalam";
+  String kjk="malayalam";
+
+ String output="";
+  for(int i=kjk.length-1;i>=0;i--){
+    output +=kjk[i]; 
+  }
+  if(kl==output){
+  print(" the string is palaindrome");
+  }
+  else{
+    print("the string is not a palindrome");
+  }
+
+
+  //count vowels
+  
+  String name="krishna";
+  var list1=name.split("");
+  int cnt=0;
+  
+  print(list1);
+  for(int i=1;i<list1.length;i++){
+    if(list1[i]=="a"||list1[i]=="e"||list1[i]=="i"||list1[i]=="o"||list1[i]=="u"){
+      cnt++;
+    }
+  }print("$cnt");
+  
+  
+  //Replace space
+  
+  String parent="its a blessing to have them";
+  print(parent.replaceAll(" ","-"));
+
+
+  //reverse a string
+  
+  String frds="krish";
+  var list3=frds.split("");
+  print(list3);
+  String re1="";
+  for(int i=0;i<list3.length;i++){
+    re1=list3[i]+re1; 
+    print("$re1");
+  } print("$re1");
+
+
+// remove the digit
+     
+ String text = "krishna0012@gmailcom";
+  String result = "";
+
+  for (int i = 0; i < text.length; i++) {
+    var ch = text[i];
+    
+    if (!(ch == '0' || ch == '1' || ch == '2' || ch == '3' || ch == '4' ||
+          ch == '5' || ch == '6' || ch == '7' || ch == '8' || ch == '9'))     {
+      result = result + ch;
+    }
+  }
+
+  print(result);
+
+
+//count the words
+  
+ String text1 = "Count the number of words in a string";
+  List words = text1.split(' ');
+  int count = 0;
+
+  for (int i = 0; i < words.length; i++) {
+    if (words[i] != "") {
+      count++;
+    }
+  }
+
+  print("Word count: $count"); 
+
+
+
+  //sort
+  
+  String input1 = "5,3,8,1,9";
+  
+  List  stringList = input1.split(',');         
+  List numberList = [];                          
+
+  for (int i = 0; i < stringList.length; i++) {
+    numberList.add(int.parse(stringList[i]));        
+  }
+
+  numberList.sort();                                  
+
+  print(numberList);
+
+
+
+  // Anagram 
+  
+  String a="Listen";
+  String b="Silent";
+  
+  var s1=(a.toLowerCase().split('')..sort()).join();
+  var s2=(b.toLowerCase().split('')..sort()).join();
+  
+  if(a==b){
+    print("It is a Anagram");
+  }
+  else{
+    print("It is not a Anagram");
+  }
+
+
+
+void main(){
+ 
+   bool isAnagram=checkAnagrams();
+   if(isAnagram){
+     print("Anagrams");
+   }
+   else{
+     print("Not Anagrams");
+   }
+ }
+bool checkAnagrams(){
+  String str1="listen";
+  String str2="silent";
+  
+  if(str1.length!=str2.length){
+        return false;
+  }
+
+    
+  List l1=List.filled(26,0);
+  List l2=List.filled(26,0);
+  print(l1);
+  print(l2);
+    
+    for(int i=0;i<str1.length;i++){
+      int l1_index=str1.codeUnitAt(i)-97;
+      int l2_index=str2.codeUnitAt(i)-97;
+   
+      l1[l1_index]++;
+      l2[l2_index]++;
+        
+    }
+    print(l1);
+  print(l2);
+   for(int i=0;i<l1.length;i++){
+     if(l1[i]!=l2[i]){
+        return false;
+     }
+   }
+ St print("hi");
+    return true;
+  }
+  
+}
+
+void main(){
+ //Strong password
+  
+  String password1 = "krish@123";
+  print("$password1 is strong: ${strongpass(password1)}"); 
+  
+   
+
+}
+
+
+bool strongpass(String password) {
+  
+  if (password.length < 8) {
+    return false;
+  }
+  else if (!password.contains(RegExp(r'[A-Z]'))) {
+    return false;
+  }
+
+  else if (!password.contains(RegExp(r'[a-z]'))) {
+    return false;
+  }
+
+  else if (!password.contains(RegExp(r'[0-9]'))) {
+    return false;
+  }
+
+  else if (!password.contains(RegExp(r'[!@#$%^&*]'))) {
+    return false;
+  }
+
+  return true;
+}
